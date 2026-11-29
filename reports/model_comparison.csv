@@ -1,0 +1,4 @@
+﻿Model,Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1 (%),Weighted F1 (%)
+Random Baseline,17.62,17.13,17.99,17.31,17.46
+Saját CNN,71.72,72.06,67.56,67.34,70.43
+MobileNetV2,86.48,84.83,83.61,84.08,86.3

@@ -1,0 +1,38 @@
+
+CNN TESZTEREDMÉNYEK
+
+Modell: best_cnn_extended.pth
+Tesztképek száma: 244
+
+Test Loss: 0.7309
+Accuracy: 71.72%
+
+Macro Precision: 0.7206
+Macro Recall: 0.6756
+Macro F1: 0.6734
+Weighted F1: 0.7043
+
+CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+   cardboard     0.9231    0.9231    0.9231        39
+       glass     0.5395    0.9318    0.6833        44
+       metal     0.8125    0.6500    0.7222        40
+       paper     0.7931    0.8519    0.8214        54
+     plastic     0.7000    0.4468    0.5455        47
+       trash     0.5556    0.2500    0.3448        20
+
+    accuracy                         0.7172       244
+   macro avg     0.7206    0.6756    0.6734       244
+weighted avg     0.7339    0.7172    0.7043       244
+
+
+CONFUSION MATRIX
+
+[[36  0  0  2  1  0]
+ [ 1 41  1  0  1  0]
+ [ 0 12 26  0  1  1]
+ [ 0  3  0 46  5  0]
+ [ 0 11  2 10 21  3]
+ [ 2  9  3  0  1  5]]

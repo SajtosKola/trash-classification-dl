@@ -1,0 +1,13 @@
+﻿Actual class,Example type,Test index,Predicted class,Confidence
+cardboard,helyes,15,cardboard,0.9999
+cardboard,hibas,84,paper,0.9306
+glass,helyes,1,glass,1.0
+glass,hibas,6,plastic,0.5877
+metal,helyes,5,metal,0.9902
+metal,hibas,41,trash,0.7676
+paper,helyes,3,paper,0.9911
+paper,hibas,9,metal,0.491
+plastic,helyes,4,plastic,0.9911
+plastic,hibas,8,glass,0.7619
+trash,helyes,2,trash,0.9988
+trash,hibas,0,cardboard,0.6875

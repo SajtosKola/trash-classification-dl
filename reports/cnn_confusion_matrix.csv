@@ -1,0 +1,7 @@
+﻿Actual / Predicted,cardboard,glass,metal,paper,plastic,trash
+cardboard,36,0,0,2,1,0
+glass,1,41,1,0,1,0
+metal,0,12,26,0,1,1
+paper,0,3,0,46,5,0
+plastic,0,11,2,10,21,3
+trash,2,9,3,0,1,5

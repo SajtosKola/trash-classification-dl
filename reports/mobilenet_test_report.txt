@@ -1,0 +1,38 @@
+
+MOBILENETV2 TESZTEREDMÉNYEK
+
+Modell: best_mobilenet_finetuned_extended.pth
+Tesztképek száma: 244
+
+Test Loss: 0.3991
+Accuracy: 86.48%
+
+Macro Precision: 0.8483
+Macro Recall: 0.8361
+Macro F1: 0.8408
+Weighted F1: 0.8630
+
+CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+   cardboard     0.9474    0.9231    0.9351        39
+       glass     0.8889    0.9091    0.8989        44
+       metal     0.9231    0.9000    0.9114        40
+       paper     0.8197    0.9259    0.8696        54
+     plastic     0.8636    0.8085    0.8352        47
+       trash     0.6471    0.5500    0.5946        20
+
+    accuracy                         0.8648       244
+   macro avg     0.8483    0.8361    0.8408       244
+weighted avg     0.8638    0.8648    0.8630       244
+
+
+CONFUSION MATRIX
+
+[[36  0  0  3  0  0]
+ [ 0 40  1  0  2  1]
+ [ 0  1 36  1  0  2]
+ [ 1  0  1 50  1  1]
+ [ 0  4  0  3 38  2]
+ [ 1  0  1  4  3 11]]
